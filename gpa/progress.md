@@ -22,6 +22,13 @@
 
 ## 로그
 
+### 2026-12-18 16:52 KST · linux-ws · gpa_se main @ b2f8ae4
+
+- **한 일**: 검색 DB를 full-human 대신 **proteome에서 동정된 단백질로 한정**하도록 전환(중단 후 재빌드). 이번 연구는 **N-glycosylation만** focus.
+- **핵심 수치**: proteome 동정 gene 10,518 → FASTA 단백질 10,545개로 한정(전체 20,411의 51%, gene 매칭 10,443). N-glyco 인덱스 재빌드 시작.
+- **남은 문제**: 한정 DB 빌드 메모리/시간 확인 중.
+- **다음 할 일(ETA)**: 한정 인덱스 빌드 완료 → PDC000249 ms2 360개 전체 검색 + FDR.
+
 ### 2026-12-18 16:42 KST · linux-ws · gpa_se main @ b2f8ae4
 
 - **한 일**: 분석환경 구성(venv + 의존성). 파이프라인 end-to-end 스모크 검증 통과. PDC000249 대상 full-human 인덱스 빌드 진행 중.
