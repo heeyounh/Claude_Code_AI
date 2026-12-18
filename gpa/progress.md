@@ -22,6 +22,13 @@
 
 ## 로그
 
+### 2026-12-18 16:52 KST · linux-ws · gpa_se main @ b2f8ae4 (전체 검색 전 점검)
+
+- **한 일**: 사용 엔진이 v1이 아니라 **main(v0.12.1)** 임을 확인. v1은 별도(브랜치 `v1-dev`, 최신 태그 **`v1.1-rc5`**)에 있으며 HCD-only·isobaric label(TMT)·reporter 정량 기능과 CPTAC 가이드 문서를 포함. PDC000249 ms2 활성화 구성 및 v1의 TMT10/reporter 옵션 점검.
+- **핵심 수치**: PDC000249 ms2 3파일 모두 **HCD 단독**(76,011 / 77,262 / 75,812 scans; CID·ETD 0). v1은 `--label tmt10` 지원 + reporter(126–131) 스코어링 제외 & 채널 정량 추출 확인.
+- **남은 문제**: 지금까지 준비는 main 기준인데 데이터(HCD-only + TMT10)에는 v1이 적합. v1은 사전구축 GPADB 입력 방식이라 워크플로 상이. v1 요구 환경 Python 3.9(현재 3.12).
+- **다음 할 일**: v1 전환 여부 결정 → v1 CPTAC 워크플로(GPADB + HCD-only + TMT10 라벨 + reporter 제외) 정리·세팅.
+
 ### 2026-12-18 16:52 KST · linux-ws · gpa_se main @ b2f8ae4
 
 - **한 일**: 검색 DB를 full-human 대신 **proteome에서 동정된 단백질로 한정**하도록 전환(중단 후 재빌드). 이번 연구는 **N-glycosylation만** focus.
