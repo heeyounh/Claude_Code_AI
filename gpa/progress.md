@@ -22,6 +22,13 @@
 
 ## 로그
 
+### 2026-12-18 16:59 KST · linux-ws · gpa_se v1.1-rc5 @ 6248795 (v1 전환·검증)
+
+- **한 일**: v1.1-rc5를 별도 worktree로 체크아웃(main 트리 유지). Python 3.9 격리환경 구성 후 회귀 테스트 실행. CPTAC(HCD-only·TMT10) 워크플로 정리.
+- **핵심 수치**: 회귀 테스트 **372 passed**(AGP two-level 13 passed), numpy 1.21.5/pandas 1.4.4/Python 3.9.25. PDC000249 ms2 = 17개 TMT set 그룹(각 12분획, 일부 2~3회 재획득). HCD 단독.
+- **남은 문제**: 검색 DB를 N-glyco 주석 단백질로 더 축소 필요(현재 10,545는 과대 — 가이드 권장 처음 100~200). v1 CPTAC 데이터/가이드/glycan 목록은 rc5 태그 이후분이라 별도 반영. 검색 전 precursor 질량오차(±7.18ppm 고정) 사전 점검 필요.
+- **다음 할 일**: TMT set 1개(12분획) + entrapment 1회 시험 검색(사용자 확인 후 실행). decoy-mode 기본 symmetric, 데이터셋 1개=단일 TDC 그룹.
+
 ### 2026-12-18 16:52 KST · linux-ws · gpa_se main @ b2f8ae4 (전체 검색 전 점검)
 
 - **한 일**: 사용 엔진이 v1이 아니라 **main(v0.12.1)** 임을 확인. v1은 별도(브랜치 `v1-dev`, 최신 태그 **`v1.1-rc5`**)에 있으며 HCD-only·isobaric label(TMT)·reporter 정량 기능과 CPTAC 가이드 문서를 포함. PDC000249 ms2 활성화 구성 및 v1의 TMT10/reporter 옵션 점검.
