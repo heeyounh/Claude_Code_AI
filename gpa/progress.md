@@ -22,6 +22,13 @@
 
 ## 로그
 
+### 2026-12-20 02:59 KST · linux-ws · gpa_se v1.1-rc5 @ 6248795 + 로컬 수정(미커밋) (2개 런, FDR 5% 재판정)
+
+- **한 일**: 같은 2개 런의 검색 결과를 FDR 5%로 다시 판정.
+- **핵심 수치** (peptide confirmed): 200 단백질 DB 792 GSM·432 glycopeptide·77 단백질(entrapment 추정 3.8%), 859 단백질 DB 1,020 GSM·583 glycopeptide·132 단백질(9.6%). 200 DB의 792개 중 788개가 859 DB에서도 같은 glycopeptide.
+- **남은 문제**: 859 DB는 실제 오류율 추정이 5%보다 높음. tied(site inferred)는 entrapment 추정이 약 100%라 제외.
+- **다음 할 일**: TMT set 1개(12분획) 검색 여부 결정.
+
 ### 2026-12-20 02:55 KST · linux-ws · gpa_se v1.1-rc5 @ 6248795 + 로컬 수정(미커밋) (2개 런 시험 검색)
 
 - **한 일**: PDC000249 TMT set 1개의 2개 분획으로 시험 검색(효모 entrapment 포함). precursor 입력값 문제를 찾아 수정, 테스트 377 passed.
